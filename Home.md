@@ -4,8 +4,8 @@
 The theme of my  system is "Dynamic Object Detection and Visualization." The system's key function is to dynamically identify items and visually display this data. It continuously detects changes in the surroundings in real-time by utilizing ultrasonic sensors and servo motors. The collected data is converted into easy-to-understand visual representations using color-changing LEDs and visualization using Processing IDE. This theme highlights the system's interactive character, encouraging users to interact with and investigate its real-time reactions to the environment.
 
 ## IDE:
-Arduino IDE
-Processing IDE
+1. Arduino IDE
+1. Processing IDE
 
 ## Component:
 •	ESP8266 

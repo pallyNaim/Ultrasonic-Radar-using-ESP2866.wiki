@@ -13,7 +13,7 @@ ESP8266
 * RGB 5050 LED MODULE
 * SG90 Micro-servo motor
 
-The design using Fritzing
+## The design using Fritzing
 
 ![Screenshot 2024-05-09 171527](https://github.com/pallyNaim/Ultrasonic-Radar-using-ESP2866/assets/139543627/37461ddb-60ed-4d0d-827b-3273469a0418)
 

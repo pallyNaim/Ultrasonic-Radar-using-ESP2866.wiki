@@ -22,7 +22,7 @@ The design using Fritzing
 
 ![4d9cd1f5-4150-4ee6-829f-b2b971024b9c](https://github.com/pallyNaim/Ultrasonic-Radar-using-ESP2866/assets/139543627/ec2969d7-5fa4-4b63-95f8-7d8339e236dd)
 
-Output
+## Output
 
 ![Screenshot 2024-05-09 215541](https://github.com/pallyNaim/Ultrasonic-Radar-using-ESP2866/assets/139543627/32846bac-4bcb-482c-85f8-3f5a323febdd)
 Using Processing IDE
